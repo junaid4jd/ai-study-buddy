@@ -11,7 +11,8 @@ class ApiConfig {
   // 5. Copy the key and paste it below
 
   // IMPORTANT: Replace "" with your actual API key
-  static const String openAiApiKey = "";
+  static const String openAiApiKey =
+      "REMOVED_OPENAI_KEY";
 
   // ============================================================================
   // OPENAI SETTINGS - CUSTOMIZE AS NEEDED
