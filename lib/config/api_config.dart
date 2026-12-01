@@ -10,9 +10,12 @@ class ApiConfig {
   // 4. Click "Create new secret key"
   // 5. Copy the key and paste it below
 
-  // IMPORTANT: Replace "" with your actual API key
+  // IMPORTANT: Never hardcode the key here. Pass it at build/run time:
+  //   flutter run --dart-define=OPENAI_API_KEY=sk-...
+  // For production, call OpenAI from a backend (e.g. a Cloud Function) instead,
+  // because any key bundled in the app can be extracted from the binary.
   static const String openAiApiKey =
-      "REMOVED_OPENAI_KEY";
+      String.fromEnvironment('OPENAI_API_KEY');
 
   // ============================================================================
   // OPENAI SETTINGS - CUSTOMIZE AS NEEDED
